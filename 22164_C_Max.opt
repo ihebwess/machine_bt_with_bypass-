@@ -1,0 +1,352 @@
+CXProgVer:="1.6";
+DockManager:=
+BEGIN
+ Bar[0]:=
+ BEGIN
+  BarID:=59422;
+  Bars:=6;
+  Bar[0]:=0;
+  Bar[1]:=59415;
+  Bar[2]:=59414;
+  Bar[3]:=59412;
+  Bar[4]:=59416;
+  Bar[5]:=0;
+  Style:=0;
+  ExStyle:=0;
+  PrevFloating:=0;
+  MDIChild:=0;
+  PctWidth:="0";
+  MRUFloat:="0 0";
+  MRUHorzDock:="0 0";
+  MRUVertDock:="0 0";
+  MRUDockingState:=0;
+  DockingStyle:=0;
+  TypeID:=0;
+  ClassName:="";
+  WindowName:="";
+  ResourceID:=0;
+ END;
+ Bar[1]:=
+ BEGIN
+  BarID:=59420;
+  Bars:=3;
+  Bar[0]:=0;
+  Bar[1]:=59413;
+  Bar[2]:=0;
+  Style:=0;
+  ExStyle:=0;
+  PrevFloating:=0;
+  MDIChild:=0;
+  PctWidth:="0";
+  MRUFloat:="0 0";
+  MRUHorzDock:="0 0";
+  MRUVertDock:="0 0";
+  MRUDockingState:=0;
+  DockingStyle:=0;
+  TypeID:=0;
+  ClassName:="";
+  WindowName:="";
+  ResourceID:=0;
+ END;
+ Bar[2]:=
+ BEGIN
+  BarID:=59414;
+  Visible:=0;
+  Pos:="1 5";
+  Docking:=1;
+  MRUDockID:=59422;
+  MRUDockPos:="1 5 353 185";
+  MRUFloatStyle:=4;
+  MRUFloatPos:="-2147483648 0";
+  Style:=36756;
+  ExStyle:=3889;
+  PrevFloating:=0;
+  MDIChild:=0;
+  PctWidth:="805881";
+  MRUFloat:="300 180";
+  MRUHorzDock:="1233 180";
+  MRUVertDock:="300 180";
+  MRUDockingState:=0;
+  DockingStyle:=61440;
+  TypeID:=0;
+  ClassName:="COutputWindow";
+  WindowName:="Output";
+  ResourceID:=0;
+ END;
+ Bar[3]:=
+ BEGIN
+  BarID:=59412;
+  Pos:="772 5";
+  Docking:=1;
+  MRUDockID:=59422;
+  MRUDockPos:="772 5 1536 185";
+  MRUFloatStyle:=4;
+  MRUFloatPos:="-2147483648 0";
+  Style:=36756;
+  ExStyle:=3889;
+  PrevFloating:=0;
+  MDIChild:=0;
+  PctWidth:="500000";
+  MRUFloat:="300 180";
+  MRUHorzDock:="764 180";
+  MRUVertDock:="300 180";
+  MRUDockingState:=0;
+  DockingStyle:=61440;
+  TypeID:=0;
+  ClassName:="CWatchWindowContainer";
+  WindowName:="Watch Window";
+  ResourceID:=0;
+ END;
+ Bar[4]:=
+ BEGIN
+  BarID:=59416;
+  Visible:=0;
+  Pos:="1 5";
+  Docking:=1;
+  MRUDockID:=0;
+  MRUDockPos:="1 5 566 185";
+  MRUFloatStyle:=4;
+  MRUFloatPos:="-2147483648 0";
+  Style:=36756;
+  ExStyle:=3889;
+  PrevFloating:=0;
+  MDIChild:=0;
+  PctWidth:="1789541";
+  MRUFloat:="300 180";
+  MRUHorzDock:="2738 180";
+  MRUVertDock:="300 180";
+  MRUDockingState:=0;
+  DockingStyle:=61440;
+  TypeID:=0;
+  ClassName:="CPIVWindowContainer";
+  WindowName:="FB/Structure Instance Viewer";
+  ResourceID:=0;
+ END;
+ Bar[5]:=
+ BEGIN
+  BarID:=59413;
+  Pos:="0 -2";
+  Docking:=1;
+  MRUDockID:=59420;
+  MRUDockPos:="0 -2 298 447";
+  MRUFloatStyle:=4;
+  MRUFloatPos:="-2147483648 0";
+  Style:=8084;
+  ExStyle:=3889;
+  PrevFloating:=0;
+  MDIChild:=0;
+  PctWidth:="1000000";
+  MRUFloat:="300 180";
+  MRUHorzDock:="300 180";
+  MRUVertDock:="298 449";
+  MRUDockingState:=0;
+  DockingStyle:=61440;
+  TypeID:=0;
+  ClassName:="CWorkspace";
+  WindowName:="Project Workspace";
+  ResourceID:=0;
+ END;
+ Bar[6]:=
+ BEGIN
+  BarID:=59415;
+  Pos:="1 5";
+  Docking:=1;
+  MRUDockID:=59422;
+  MRUDockPos:="1 5 766 185";
+  MRUFloatStyle:=4;
+  MRUFloatPos:="-2147483648 0";
+  Style:=36756;
+  ExStyle:=3889;
+  PrevFloating:=0;
+  MDIChild:=0;
+  PctWidth:="500000";
+  MRUFloat:="300 180";
+  MRUHorzDock:="765 180";
+  MRUVertDock:="300 180";
+  MRUDockingState:=0;
+  DockingStyle:=61440;
+  TypeID:=0;
+  ClassName:="CCrossReferenceWindow";
+  WindowName:="Address Reference Tool";
+  ResourceID:=0;
+ END;
+ Bars:=7;
+ Screen:="1536 864";
+END;
+ProjectTree:=
+BEGIN
+ Item[0]:=0;
+ Item[1]:=2;
+ Item[2]:=12;
+ Item[3]:=13;
+ ItemCount:=4;
+ Sumcheck:=59;
+ Selected:=31;
+ ScrollPos:="0 5";
+END;
+Frame[0]:=
+BEGIN
+ Norm:="0000 0000 1098 0313";
+ Min:="-001 -001";
+ Access:="PROGRAM:NuovoProgetto.Resources.NuovaRisorsa1.Programs.NuovoProgramma1.Sections.Sezione6!Sezione6";
+ Type:=1;
+ Views:=
+ BEGIN
+  View[0]:=
+  BEGIN
+   Yscroll:=20;
+  END;
+  nViews:=1;
+ END;
+END;
+Frame[1]:=
+BEGIN
+ Norm:="0026 0026 1128 0343";
+ Min:="-001 -001";
+ Access:="PROGRAM:NuovoProgetto.Resources.NuovaRisorsa1.Programs.NuovoProgramma1.Sections.Sezione10!Sezione10";
+ Type:=1;
+ Views:=
+ BEGIN
+  View[0]:=
+  BEGIN
+  END;
+  nViews:=1;
+ END;
+END;
+Frame[2]:=
+BEGIN
+ Max:=true;
+ Norm:="0052 0052 1154 0369";
+ Min:="-001 -001";
+ Access:="PROGRAM:NuovoProgetto.Resources.NuovaRisorsa1.Programs.NuovoProgramma1.Sections.Sezione15!Sezione15";
+ Type:=1;
+ Views:=
+ BEGIN
+  View[0]:=
+  BEGIN
+  END;
+  nViews:=1;
+ END;
+END;
+nFrames:=3;
+WatchWindow:=
+BEGIN
+ NumWatch:=3;
+ Watches[0]:=
+ BEGIN
+  SheetName:="sheet1";
+  ColumnWidth[0]:=60;
+  ColumnWidth[1]:=33;
+  ColumnWidth[2]:=60;
+  ColumnWidth[3]:=142;
+  ColumnWidth[4]:=41;
+  ColumnWidth[5]:=96;
+  NumWatches:=10;
+  Watch[0]:=
+  BEGIN
+   PLC:="NuovoPLC1";
+   Reference:="230";
+   TypeKnown:=true;
+   Path:="PROJECT:!NuovoProgetto.Resources.NuovaRisorsa1.Symbols";
+   Type:=200;
+  END;
+  Watch[1]:=
+  BEGIN
+   PLC:="NuovoPLC1";
+   Reference:="DM1940";
+   TypeKnown:=true;
+   Path:="PROJECT:!NuovoProgetto.Resources.NuovaRisorsa1.Symbols";
+   Type:=200;
+  END;
+  Watch[2]:=
+  BEGIN
+   PLC:="NuovoPLC1";
+   Reference:="HR4";
+   TypeKnown:=true;
+   Path:="PROJECT:!NuovoProgetto.Resources.NuovaRisorsa1.Symbols";
+   Type:=200;
+  END;
+  Watch[3]:=
+  BEGIN
+   PLC:="NuovoPLC1";
+   Reference:="HR5";
+   TypeKnown:=true;
+   Path:="PROJECT:!NuovoProgetto.Resources.NuovaRisorsa1.Symbols";
+   Type:=200;
+  END;
+  Watch[4]:=
+  BEGIN
+   PLC:="NuovoPLC1";
+   Reference:="100.04";
+   TypeKnown:=true;
+   Path:="PROJECT:!NuovoProgetto.Resources.NuovaRisorsa1.Symbols";
+   Type:=0;
+  END;
+  Watch[5]:=
+  BEGIN
+   PLC:="NuovoPLC1";
+   Reference:="DM138";
+   TypeKnown:=true;
+   Path:="PROJECT:!NuovoProgetto.Resources.NuovaRisorsa1.Symbols";
+   Type:=200;
+  END;
+  Watch[6]:=
+  BEGIN
+   PLC:="NuovoPLC1";
+   Reference:="DM139";
+   TypeKnown:=true;
+   Path:="PROJECT:!NuovoProgetto.Resources.NuovaRisorsa1.Symbols";
+   Type:=200;
+  END;
+  Watch[7]:=
+  BEGIN
+   PLC:="NuovoPLC1";
+   Reference:="1.10";
+   TypeKnown:=true;
+   Path:="PROJECT:!NuovoProgetto.Resources.NuovaRisorsa1.Symbols";
+   Type:=0;
+  END;
+  Watch[8]:=
+  BEGIN
+   PLC:="NuovoPLC1";
+   Reference:="1.08";
+   TypeKnown:=true;
+   Path:="PROJECT:!NuovoProgetto.Resources.NuovaRisorsa1.Symbols";
+   Type:=0;
+  END;
+  Watch[9]:=
+  BEGIN
+  END;
+ END;
+ Watches[1]:=
+ BEGIN
+  SheetName:="sheet2";
+  ColumnWidth[0]:=60;
+  ColumnWidth[1]:=33;
+  ColumnWidth[2]:=60;
+  ColumnWidth[3]:=132;
+  ColumnWidth[4]:=60;
+  ColumnWidth[5]:=6;
+  NumWatches:=1;
+  Watch[0]:=
+  BEGIN
+  END;
+ END;
+ Watches[2]:=
+ BEGIN
+  SheetName:="sheet3";
+  ColumnWidth[0]:=60;
+  ColumnWidth[1]:=33;
+  ColumnWidth[2]:=60;
+  ColumnWidth[3]:=132;
+  ColumnWidth[4]:=60;
+  ColumnWidth[5]:=6;
+  NumWatches:=1;
+  Watch[0]:=
+  BEGIN
+  END;
+ END;
+END;
+PrintPageSettings:=
+BEGIN
+END;
