@@ -1,0 +1,23 @@
+<LIBRARY>
+  <COMMENT>
+    DM_comment
+  </COMMENT>
+  <PLCTYPE>
+    CQM1H
+  </PLCTYPE>
+  <SYMBOL>
+    	CHANNEL	DM50	0 when start cycle automatique		0	
+    	CHANNEL	DM52	0 when start cycle automatique		0	
+    	CHANNEL	DM80	rangee actuelle		0	
+    	CHANNEL	DM84	nombre totale des etages 		0	
+    	CHANNEL	DM88	nombre d'etage actuelle		0	
+    	CHANNEL	DM179	vidange timer 		0	
+    	CHANNEL	DM1366	range before the last 		0	
+    	CHANNEL	DM1850	etage de réference		0	
+    	CHANNEL	DM1930	100		0	
+    	CHANNEL	DM1940	position actuelle elev rouleaux		0	
+    	CHANNEL	DM1950	prend le valeur position encodeur de etatge de depart 		0	
+    	CHANNEL	DM1954	DM1940 initiale		0	
+    	CHANNEL	DM1970	espacement entre etage et etage en impulsion		0	
+  </SYMBOL>
+</LIBRARY>

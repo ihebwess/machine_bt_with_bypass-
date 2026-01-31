@@ -52,31 +52,6 @@ BEGIN
  BEGIN
   BarID:=59414;
   Visible:=0;
-  Pos:="1 5";
-  Docking:=1;
-  MRUDockID:=59422;
-  MRUDockPos:="1 5 1136 185";
-  MRUFloatStyle:=4;
-  MRUFloatPos:="-2147483648 0";
-  Style:=36756;
-  ExStyle:=3889;
-  PrevFloating:=0;
-  MDIChild:=0;
-  PctWidth:="1000000";
-  MRUFloat:="300 180";
-  MRUHorzDock:="1135 180";
-  MRUVertDock:="300 180";
-  MRUDockingState:=0;
-  DockingStyle:=61440;
-  TypeID:=0;
-  ClassName:="COutputWindow";
-  WindowName:="Output";
-  ResourceID:=0;
- END;
- Bar[3]:=
- BEGIN
-  BarID:=59412;
-  Visible:=0;
   Pos:="772 5";
   Docking:=1;
   MRUDockID:=59422;
@@ -94,6 +69,31 @@ BEGIN
   MRUDockingState:=0;
   DockingStyle:=61440;
   TypeID:=0;
+  ClassName:="COutputWindow";
+  WindowName:="Output";
+  ResourceID:=0;
+ END;
+ Bar[3]:=
+ BEGIN
+  BarID:=59412;
+  Visible:=0;
+  Pos:="58 5";
+  Docking:=1;
+  MRUDockID:=59422;
+  MRUDockPos:="58 5 1536 185";
+  MRUFloatStyle:=4;
+  MRUFloatPos:="-2147483648 0";
+  Style:=36756;
+  ExStyle:=3889;
+  PrevFloating:=0;
+  MDIChild:=0;
+  PctWidth:="966036";
+  MRUFloat:="300 180";
+  MRUHorzDock:="1478 180";
+  MRUVertDock:="300 180";
+  MRUDockingState:=0;
+  DockingStyle:=61440;
+  TypeID:=0;
   ClassName:="CWatchWindowContainer";
   WindowName:="Watch Window";
   ResourceID:=0;
@@ -102,19 +102,19 @@ BEGIN
  BEGIN
   BarID:=59416;
   Visible:=0;
-  Pos:="1 5";
+  Pos:="555 5";
   Docking:=1;
   MRUDockID:=0;
-  MRUDockPos:="1 5 566 185";
+  MRUDockPos:="555 5 1536 185";
   MRUFloatStyle:=4;
   MRUFloatPos:="-2147483648 0";
   Style:=36756;
   ExStyle:=3889;
   PrevFloating:=0;
   MDIChild:=0;
-  PctWidth:="1789541";
+  PctWidth:="641515";
   MRUFloat:="300 180";
-  MRUHorzDock:="2738 180";
+  MRUHorzDock:="981 180";
   MRUVertDock:="300 180";
   MRUDockingState:=0;
   DockingStyle:=61440;
@@ -129,7 +129,7 @@ BEGIN
   Pos:="0 -2";
   Docking:=1;
   MRUDockID:=59420;
-  MRUDockPos:="0 -2 301 447";
+  MRUDockPos:="0 -2 310 634";
   MRUFloatStyle:=4;
   MRUFloatPos:="-2147483648 0";
   Style:=8084;
@@ -139,7 +139,7 @@ BEGIN
   PctWidth:="1000000";
   MRUFloat:="300 180";
   MRUHorzDock:="300 180";
-  MRUVertDock:="301 449";
+  MRUVertDock:="310 636";
   MRUDockingState:=0;
   DockingStyle:=61440;
   TypeID:=0;
@@ -150,10 +150,11 @@ BEGIN
  Bar[6]:=
  BEGIN
   BarID:=59415;
+  Visible:=0;
   Pos:="1 5";
   Docking:=1;
   MRUDockID:=59422;
-  MRUDockPos:="1 5 1536 185";
+  MRUDockPos:="1 5 1136 185";
   MRUFloatStyle:=4;
   MRUFloatPos:="-2147483648 0";
   Style:=36756;
@@ -162,7 +163,7 @@ BEGIN
   MDIChild:=0;
   PctWidth:="1000000";
   MRUFloat:="300 180";
-  MRUHorzDock:="1535 180";
+  MRUHorzDock:="1135 180";
   MRUVertDock:="300 180";
   MRUDockingState:=0;
   DockingStyle:=61440;
@@ -181,59 +182,57 @@ BEGIN
  Item[2]:=12;
  Item[3]:=13;
  ItemCount:=4;
- Sumcheck:=59;
- Selected:=21;
+ Sumcheck:=61;
+ Selected:=20;
 END;
 Frame[0]:=
 BEGIN
- Norm:="0208 0208 1229 0634";
+ Norm:="0208 0208 1220 0634";
  Min:="-001 -001";
- Path:="C:\Users\ihebw\OneDrive\Bureau\sotemail\programe_sotemail_bt_entre et sortie four\chargement_box\bt_chargemnt_francais.cxp";
- Access:="PROJECT:!NewProject.Resources.NewResource1";
- Type:=8;
+ Access:="PROGRAM:NewProject.Resources.NewResource1.Programs.NewProgram1.Sections.Section19!Section19";
+ Type:=1;
  Views:=
  BEGIN
   View[0]:=
   BEGIN
-   Mag:=1;
   END;
   nViews:=1;
  END;
 END;
 Frame[1]:=
 BEGIN
- Norm:="0078 0078 1099 0504";
+ Norm:="0156 0156 1168 0582";
  Min:="-001 -001";
- Access:="PROGRAM:NewProject.Resources.NewResource1.Programs.NewProgram1.Sections.Section2!Section2";
+ Access:="PROGRAM:NewProject.Resources.NewResource1.Programs.NewProgram1.Sections.Section18!Section18";
  Type:=1;
  Views:=
  BEGIN
   View[0]:=
   BEGIN
+   Yscroll:=3;
   END;
   nViews:=1;
  END;
 END;
 Frame[2]:=
 BEGIN
- Norm:="0052 0052 1151 0369";
+ Norm:="0000 0000 1012 0426";
  Min:="-001 -001";
- Access:="PROGRAM:NewProject.Resources.NewResource1.Programs.NewProgram1.Sections.Section6!Section6";
+ Access:="PROGRAM:NewProject.Resources.NewResource1.Programs.NewProgram1.Sections.Section16!Section16";
  Type:=1;
  Views:=
  BEGIN
   View[0]:=
   BEGIN
-   Yscroll:=64;
   END;
   nViews:=1;
  END;
 END;
 Frame[3]:=
 BEGIN
- Norm:="0078 0078 1177 0395";
+ Norm:="0026 0026 1038 0452";
  Min:="-001 -001";
- Access:="PROGRAM:NewProject.Resources.NewResource1.Programs.NewProgram1.Sections.Section11!Section11";
+ Access:="PROGRAM:NewProject.Resources.NewResource1.Programs.NewProgram1.Sections.Section15!Section15";
  Type:=1;
  Views:=
  BEGIN
@@ -245,7 +244,7 @@ BEGIN
 END;
 Frame[4]:=
 BEGIN
- Norm:="0104 0104 1203 0421";
+ Norm:="0052 0052 1064 0478";
  Min:="-001 -001";
  Access:="PROGRAM:NewProject.Resources.NewResource1.Programs.NewProgram1.Sections.Section14!Section14";
  Type:=1;
@@ -259,7 +258,7 @@ BEGIN
 END;
 Frame[5]:=
 BEGIN
- Norm:="0130 0130 1229 0447";
+ Norm:="0078 0078 1090 0504";
  Min:="-001 -001";
  Access:="PROGRAM:NewProject.Resources.NewResource1.Programs.NewProgram1.Sections.Section8!Section8";
  Type:=1;
@@ -267,31 +266,30 @@ BEGIN
  BEGIN
   View[0]:=
   BEGIN
-   Yscroll:=29;
+   Yscroll:=72;
   END;
   nViews:=1;
  END;
 END;
 Frame[6]:=
 BEGIN
- Norm:="0000 0000 1099 0317";
+ Norm:="0104 0104 1116 0530";
  Min:="-001 -001";
- Access:="PROGRAM:NewProject.Resources.NewResource1.Programs.NewProgram1.Sections.Section13!Section13";
+ Access:="PROGRAM:NewProject.Resources.NewResource1.Programs.NewProgram1.Sections.Section11!Section11";
  Type:=1;
  Views:=
  BEGIN
   View[0]:=
   BEGIN
-   Yscroll:=63;
   END;
   nViews:=1;
  END;
 END;
 Frame[7]:=
 BEGIN
- Norm:="0130 0130 1151 0556";
+ Norm:="0052 0052 1064 0478";
  Min:="-001 -001";
- Access:="PROGRAM:NewProject.Resources.NewResource1.Programs.NewProgram1.Sections.Section15!Section15";
+ Access:="PROGRAM:NewProject.Resources.NewResource1.Programs.NewProgram1.Sections.Section3!Section3";
  Type:=1;
  Views:=
  BEGIN
@@ -303,15 +301,14 @@ BEGIN
 END;
 Frame[8]:=
 BEGIN
- Norm:="0182 0182 1203 0608";
+ Norm:="0104 0104 1116 0530";
  Min:="-001 -001";
- Access:="PROGRAM:NewProject.Resources.NewResource1.Programs.NewProgram1.Sections.Section16!Section16";
+ Access:="PROGRAM:NewProject.Resources.NewResource1.Programs.NewProgram1.Sections.Section4!Section4";
  Type:=1;
  Views:=
  BEGIN
   View[0]:=
   BEGIN
-   Yscroll:=3;
   END;
   nViews:=1;
  END;
@@ -319,15 +316,16 @@ END;
 Frame[9]:=
 BEGIN
  Max:=true;
- Norm:="0026 0026 1125 0343";
+ Norm:="0026 0026 1038 0452";
  Min:="-001 -001";
- Access:="PROGRAM:NewProject.Resources.NewResource1.Programs.NewProgram1.Sections.Section5!Section5";
- Type:=1;
+ Path:="C:\Users\ihebw\OneDrive\Bureau\sotemail\programe_sotemail_bt_entre et sortie four\chargement_box\machine_bt_31_1.cxp";
+ Access:="PROJECT:!NewProject.Resources.NewResource1";
+ Type:=8;
  Views:=
  BEGIN
   View[0]:=
   BEGIN
-   Yscroll:=37;
+   Mag:=1;
   END;
   nViews:=1;
  END;

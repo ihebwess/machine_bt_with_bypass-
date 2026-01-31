@@ -1,0 +1,41 @@
+<LIBRARY>
+  <COMMENT>
+    hr_bit
+  </COMMENT>
+  <PLCTYPE>
+    CQM1H
+  </PLCTYPE>
+  <SYMBOL>
+    	BOOL	HR0.00	start-chargement-box-automatique		0	
+    	BOOL	HR1.00	condition pour  elev bra en position exacte et bras fermer		0	
+    	BOOL	HR1.05	BT_complet_charging_box		0	
+    	BOOL	HR2.01	condition de chercher du elev rolo vers le haut		0	
+    	BOOL	HR2.02	condition de chercher du elev bras vers le bas		0	
+    	BOOL	HR2.03	condition monter elev rolo en fin du cycle		0	
+    	BOOL	HR2.04	condition chercher table fixe  vers le bas		0	
+    	BOOL	HR2.05	condition du chercher du table fixe vers le haut		0	
+    	BOOL	HR3.00	chaine en automatique		0	
+    	BOOL	HR3.01	centrure bas_automatique et manuelle		0	
+    	BOOL	HR3.02	etat_box_ready_to_go_out		0	
+    	BOOL	HR3.03	etat_BOX_out		0	
+    	BOOL	HR3.04	WAIT FOR EMPTY BOX 		0	
+    	BOOL	HR3.05	BOX IS READY TO ENTER 		0	
+    	BOOL	HR3.06	condition d'activation cent h man et auto		0	
+    	BOOL	HR5.04	Condition alarme generale		0	
+    	BOOL	HR5.05	ALARM CENTRURE 		0	
+    	BOOL	HR8.01	ETAT ARRIERE PASSARELLA		0	
+    	BOOL	HR10.02	condition pour descent au capteur zero (aligne au box ) 		0	
+    	BOOL	HR10.03	elev bras en  pos 0		0	
+    	BOOL	HR10.13	 condition 0 elev rouleau		0	
+    	BOOL	HR10.15	machine en pos zero		0	
+    	BOOL	HR11.00	condition pour start cycle automatique 		0	
+    	BOOL	HR11.01	condition pour depart du cycle_automatique		0	
+    	BOOL	HR11.02	machine en pos initiale avec alignement entre bras et rolo		0	
+    	BOOL	HR11.03	condition pour fin du cycle		0	
+    	BOOL	HR13.00	chercher table fixe vers l'haut		0	
+    	BOOL	HR13.01	chercher table fixe vers le bas		0	
+    	BOOL	HR13.02	table mobile  aligne au table fixe		0	
+    	BOOL	HR13.03	range complet table fix		0	
+    	BOOL	HR95.00	cond vidange 		0	
+  </SYMBOL>
+</LIBRARY>

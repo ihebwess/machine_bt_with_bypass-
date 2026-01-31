@@ -1,0 +1,93 @@
+<LIBRARY>
+  <COMMENT>
+    IO
+  </COMMENT>
+  <PLCTYPE>
+    CQM1H
+  </PLCTYPE>
+  <SYMBOL>
+    	BOOL	0.06	CAP ZERO ELEV BRAS		0	
+    	BOOL	0.07	F-C H ELEV BRAS(active_low)		0	
+    	BOOL	0.08	ranger complet		0	
+    	BOOL	0.09	F-C H ELEV ROUL		0	
+    	BOOL	0.11	F-C SEC ELEV BRAS		0	
+    	BOOL	0.12	F-C TIRANT BRAS		0	
+    	BOOL	1.00	CAP BRAS OUVERT		0	
+    	BOOL	1.01	CAP BRAS FERMEE		0	
+    	BOOL	1.02	PH-C DEBORD BOX		0	
+    	BOOL	1.03	cap alignement elev rolo et elev bra		0	
+    	BOOL	1.05	consentement		0	
+    	BOOL	1.06	CAP COURROIE BAS		0	
+    	BOOL	1.07	PH-C FILA CMPL		0	
+    	BOOL	1.08	PH-C DEBUT ROUL		0	
+    	BOOL	1.09	PH-C STOP FILA		0	
+    	BOOL	1.10	PH-C ROUL BOX		0	
+    	BOOL	1.11	PH-C P.A.P		0	
+    	BOOL	1.14	CENTREUR H		0	
+    	BOOL	1.15	CENTREUR BAS		0	
+    	BOOL	2.00	COMMANDE INSEREE		0	
+    	BOOL	2.01	DCL THERMIQUE		0	
+    	BOOL	2.02	ALARME INV		0	
+    	BOOL	2.06	F-C BOX MACHINE		0	
+    	BOOL	2.08	F-C CHAINE AVANT		0	
+    	BOOL	2.09	FC_CHAINE_ARRIERE		0	
+    	BOOL	2.10	retour_partielle		0	
+    	BOOL	2.12	fc_zone_a_passarella		0	
+    	BOOL	2.13	passarella_en_avant		0	
+    	BOOL	2.14	PASSARELLA_en_arriere		0	
+    	BOOL	2.15	fc_zone_b_passarella		0	
+    	BOOL	70.02	condition monter elev rolo		0	
+    	BOOL	70.03	condition desencete elev rolo		0	
+    	BOOL	71.03	COND_Passarella_avnat		0	
+    	BOOL	71.04	cond_passarella_arriere		0	
+    	BOOL	72.08	condition_centrure		0	
+    	BOOL	72.09	condition_chaine_avant		0	
+    	BOOL	72.10	condition_chaine_arriere		0	
+    	BOOL	100.00	MONT ELEV BRAS		0	
+    	BOOL	100.01	DESCENT ELEV BRAS		0	
+    	BOOL	100.02	MONT ELEV ROUL		0	
+    	BOOL	100.03	DESCENT ELEV ROUL		0	
+    	BOOL	100.04	Courroie tab mobile		0	
+    	BOOL	100.06	M-ROUL FIXE		0	
+    	BOOL	100.10	VITESSE1 ELEV BRAS		0	
+    	BOOL	100.11	VITESSE2 ELEV BRAS		0	
+    	BOOL	100.13	VITESSE1 ELEV ROUL		0	
+    	BOOL	101.00	VITESSE3 ROUL FIXE		0	
+    	BOOL	101.08	FREIN ELEV BRAS		0	
+    	BOOL	101.09	FREIN ELEV ROUL		0	
+    	BOOL	101.10	INSER COMMANDE		0	
+    	BOOL	101.11	SIRENE		0	
+    	BOOL	101.13	M-COUROIE ENTREE		0	
+    	BOOL	102.00	M-ELEV BRAS		0	
+    	BOOL	102.01	M-ROUL BOX		0	
+    	BOOL	102.02	OUVER BRAS		0	
+    	BOOL	102.03	FERME BRAS		0	
+    	BOOL	102.06	SOULEV COURROIE		0	
+    	BOOL	102.08	M/D CENTREUR		0	
+    	BOOL	102.09	AVANT CHAINE		0	
+    	BOOL	102.10	ARRIERE CHAINE		0	
+    	BOOL	102.11	VITESSE1 CHAINE		0	
+    	BOOL	102.12	PASSARELLA  AVANT		0	
+    	BOOL	102.14	PASSARELLA  ARRIERE 		0	
+    	BOOL	102.15	PASSARELLA  ARRIERE Vitesse 1		0	
+    	BOOL	116.00	presence box avec obligation du centrerur ou non box		0	
+    	BOOL	116.01	front montant cateur zero elev bras		0	
+    	BOOL	116.10	automatique chaine		0	
+    	BOOL	116.11	man/auto		0	
+    	BOOL	117.06	condition securiter elev rolo en position bas		0	
+    	BOOL	118.10	position acutuelle>position de reference		0	
+    	BOOL	118.11	position_actuelle<positioin_de_reference 		0	
+    	BOOL	120.00	button_zero		0	
+    	BOOL	120.01	button_start_cycle_automatique 		0	
+    	BOOL	121.00	UP_cent_hmi_button		0	
+    	BOOL	121.01	descent_centrure_hmi_button		0	
+    	BOOL	121.02	BUTTON_chaine_avant_hmi		0	
+    	BOOL	121.03	button_chaine_arriere_hmi		0	
+    	BOOL	127.00	selecteur bypass		0	
+    	BOOL	135.00	delay alignemnt 		0	
+    	BOOL	140.00	front mont hr1.00		0	
+    	BOOL	170.00	condition monter et frein elev bras		0	
+    	BOOL	170.01	condition descente elev bras		0	
+    	BOOL	222.00	cond range before the last 		0	
+  </SYMBOL>
+</LIBRARY>
